@@ -1,0 +1,54 @@
+{
+  "site": "https://wahana.bengkel-las.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/air/",
+      "score": 86
+    },
+    {
+      "url": "/",
+      "score": 82
+    },
+    {
+      "url": "/istana-balon/",
+      "score": 82
+    },
+    {
+      "url": "/kereta/",
+      "score": 86
+    },
+    {
+      "url": "/kiddi-ride/",
+      "score": 86
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 82
+    },
+    {
+      "url": "/mainan-koin/",
+      "score": 82
+    },
+    {
+      "url": "/mainan-pegas/",
+      "score": 82
+    },
+    {
+      "url": "/mandi-bola/",
+      "score": 82
+    },
+    {
+      "url": "/mobil-wisata/",
+      "score": 82
+    },
+    {
+      "url": "/permainan/",
+      "score": 86
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 86
+    }
+  ]
+}
